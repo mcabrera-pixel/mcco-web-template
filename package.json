@@ -14,7 +14,7 @@
     "headers": "mcco-headers"
   },
   "dependencies": {
-    "@mcco/web-kit": "github:mcabrera-pixel/mcco-web-kit#v1.5.4",
+    "@mcco/web-kit": "github:mcabrera-pixel/mcco-web-kit#v1.5.5",
     "astro": "^7.3.4"
   },
   "devDependencies": {
